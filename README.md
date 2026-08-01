@@ -13,15 +13,11 @@ Contributions to:
 * Erlang/OTP documentation
 * Scala Website (GitHub Arctic Code Vault)
 
-## 💡 Production Highlight
-
-Designed and implemented an asynchronous processing pipeline using **Go** and **RabbitMQ** for a legacy financial application handling bulk SMS campaigns targeting **500K–1M recipients**.
-
-The legacy application and MySQL database were hosted on the same server. After each SMS was sent, the application synchronously updated recipient status within the HTTP request, resulting in request timeouts and sustained database overload during large campaigns.
-
-Without requiring a major rewrite of the legacy system, an asynchronous queue-based pipeline was introduced using RabbitMQ and Go workers. Workers processed approximately **50K status updates per batch** with controlled throughput, significantly reducing database load and eliminating request timeout failures during bulk operations.
 
 ## ✍️ Technical Writing
+
+* **1M DB Updates, 3 Days, 200 Lines of Go: A Legacy Rescue Story**
+https://dev.to/pckrishnadas88/async-processing-for-dashboard-clicks-batch-updates-in-go-6p8
 
 * **Building a Stateful Process in Elixir Without GenServer**
   https://dev.to/pckrishnadas88/building-a-stateful-process-in-elixir-without-genserver-58eb
