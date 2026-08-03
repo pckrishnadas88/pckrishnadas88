@@ -2,8 +2,6 @@
 
 Backend engineer with 13+ years of experience building production backend systems using Django, Node.js, Go.
 
-My current focus is distributed systems, concurrency, and the BEAM ecosystem. I'm building small, runnable examples to understand Erlang/OTP and Elixir from first principles, while documenting the concepts through technical articles.
-
 ## 🚀 Open Source
 
 Contributions to:
