@@ -20,14 +20,6 @@ https://dev.to/pckrishnadas88/async-processing-for-dashboard-clicks-batch-update
 * **Building a Stateful Process in Elixir Without GenServer**
   https://dev.to/pckrishnadas88/building-a-stateful-process-in-elixir-without-genserver-58eb
 
-## 🌱 Current Focus
-
-* Distributed Systems
-* Erlang/OTP
-* Elixir
-* BEAM VM
-* Fault-Tolerant Systems
-* High-Performance Backend Systems
 
 
 📧 **Email**: [pckrishnadas88@gmail.com](mailto:pckrishnadas88@gmail.com)  
