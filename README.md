@@ -1,6 +1,4 @@
-# Hi, I'm Krishnadas 👋
-
-Django developer looking for remote roles. 
+# Hi, I'm Krishnadas
 
 ## 📫 Connect with Me
 
