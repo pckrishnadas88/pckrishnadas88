@@ -1,8 +1,6 @@
 Hi, I'm Krishnadas PC 👋
 
-Senior Backend Engineer | Python | Django | FastAPI | Node.js
-
-Senior Software Engineer | Backend Systems, Data Engineering & AWS
+Senior Software Engineer|  Python | Django | FastAPI | Node.js | Backend Systems, Data Engineering & AWS
 
 Passionate about backend architecture, performance optimization, and open-source development.
 
