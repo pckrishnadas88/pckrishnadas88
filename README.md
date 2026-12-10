@@ -1,12 +1,10 @@
 Hi, I'm Krishnadas PC 👋
 
-**Senior Software Engineer | Python | Django | FastAPI | Node.js | Backend Systems | Data Engineering | AWS**
+**Technical Lead | Full-Stack & Backend Engineering | Python, Django, Node.js, React & Angular | Solution Architecture | Building Products from Scratch**
 
 Passionate about backend architecture, performance optimization, scalable data processing and open-source development.
 
 **Open Source:** Contributor to Node.js Core, Elixir, GenStage, Erlang/OTP and Pika.
-
-🚀 **Open to new opportunities:** Senior Backend Engineer / Data Engineer / Senior Python Developer roles, including remote opportunities.
 
 ## 📫 Connect with Me
 
